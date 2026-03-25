@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "Medichatbot"
+  site-url: "https://Gi-bet.github.io/Medichatbot"
+  description: ""
+  repo-branch: main
+  repo-url: "https://github.com/Gi-bet/Medichatbot"
