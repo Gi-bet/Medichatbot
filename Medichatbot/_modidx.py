@@ -5,4 +5,430 @@ d = { 'settings': { 'branch': 'main',
                 'doc_host': 'https://Gi-bet.github.io',
                 'git_url': 'https://github.com/Gi-bet/Medichatbot',
                 'lib_path': 'Medichatbot'},
-  'syms': {'Medichatbot.core': {'Medichatbot.core.foo': ('core.html#foo', 'Medichatbot/core.py')}}}
+  'syms': { 'Medichatbot.chatbot.builder.drugs': { 'Medichatbot.chatbot.builder.drugs.AvisASMR': ( 'Medichatbot/builder/010 - '
+                                                                                                   'drugs_builder.html#avisasmr',
+                                                                                                   'Medichatbot/chatbot/builder/drugs.py'),
+                                                   'Medichatbot.chatbot.builder.drugs.AvisSMR': ( 'Medichatbot/builder/010 - '
+                                                                                                  'drugs_builder.html#avissmr',
+                                                                                                  'Medichatbot/chatbot/builder/drugs.py'),
+                                                   'Medichatbot.chatbot.builder.drugs.Base': ( 'Medichatbot/builder/010 - '
+                                                                                               'drugs_builder.html#base',
+                                                                                               'Medichatbot/chatbot/builder/drugs.py'),
+                                                   'Medichatbot.chatbot.builder.drugs.Compositions': ( 'Medichatbot/builder/010 - '
+                                                                                                       'drugs_builder.html#compositions',
+                                                                                                       'Medichatbot/chatbot/builder/drugs.py'),
+                                                   'Medichatbot.chatbot.builder.drugs.ConditionsPrescription': ( 'Medichatbot/builder/010 '
+                                                                                                                 '- '
+                                                                                                                 'drugs_builder.html#conditionsprescription',
+                                                                                                                 'Medichatbot/chatbot/builder/drugs.py'),
+                                                   'Medichatbot.chatbot.builder.drugs.DispoSpec': ( 'Medichatbot/builder/010 - '
+                                                                                                    'drugs_builder.html#dispospec',
+                                                                                                    'Medichatbot/chatbot/builder/drugs.py'),
+                                                   'Medichatbot.chatbot.builder.drugs.GroupesGeneriques': ( 'Medichatbot/builder/010 - '
+                                                                                                            'drugs_builder.html#groupesgeneriques',
+                                                                                                            'Medichatbot/chatbot/builder/drugs.py'),
+                                                   'Medichatbot.chatbot.builder.drugs.InfoImportantes': ( 'Medichatbot/builder/010 - '
+                                                                                                          'drugs_builder.html#infoimportantes',
+                                                                                                          'Medichatbot/chatbot/builder/drugs.py'),
+                                                   'Medichatbot.chatbot.builder.drugs.LiensPageTC': ( 'Medichatbot/builder/010 - '
+                                                                                                      'drugs_builder.html#lienspagetc',
+                                                                                                      'Medichatbot/chatbot/builder/drugs.py'),
+                                                   'Medichatbot.chatbot.builder.drugs.MITM': ( 'Medichatbot/builder/010 - '
+                                                                                               'drugs_builder.html#mitm',
+                                                                                               'Medichatbot/chatbot/builder/drugs.py'),
+                                                   'Medichatbot.chatbot.builder.drugs.Presentations': ( 'Medichatbot/builder/010 - '
+                                                                                                        'drugs_builder.html#presentations',
+                                                                                                        'Medichatbot/chatbot/builder/drugs.py'),
+                                                   'Medichatbot.chatbot.builder.drugs.Specialites': ( 'Medichatbot/builder/010 - '
+                                                                                                      'drugs_builder.html#specialites',
+                                                                                                      'Medichatbot/chatbot/builder/drugs.py')},
+            'Medichatbot.chatbot.builder.generate_medical_profile': { 'Medichatbot.chatbot.builder.generate_medical_profile.Base': ( 'Medichatbot/builder/050 '
+                                                                                                                                     '- '
+                                                                                                                                     'generate_medical_profile.html#base',
+                                                                                                                                     'Medichatbot/chatbot/builder/generate_medical_profile.py'),
+                                                                      'Medichatbot.chatbot.builder.generate_medical_profile.MedicalProfiles': ( 'Medichatbot/builder/050 '
+                                                                                                                                                '- '
+                                                                                                                                                'generate_medical_profile.html#medicalprofiles',
+                                                                                                                                                'Medichatbot/chatbot/builder/generate_medical_profile.py'),
+                                                                      'Medichatbot.chatbot.builder.generate_medical_profile.Patients': ( 'Medichatbot/builder/050 '
+                                                                                                                                         '- '
+                                                                                                                                         'generate_medical_profile.html#patients',
+                                                                                                                                         'Medichatbot/chatbot/builder/generate_medical_profile.py'),
+                                                                      'Medichatbot.chatbot.builder.generate_medical_profile.init_schema': ( 'Medichatbot/builder/050 '
+                                                                                                                                            '- '
+                                                                                                                                            'generate_medical_profile.html#init_schema',
+                                                                                                                                            'Medichatbot/chatbot/builder/generate_medical_profile.py'),
+                                                                      'Medichatbot.chatbot.builder.generate_medical_profile.load_patients': ( 'Medichatbot/builder/050 '
+                                                                                                                                              '- '
+                                                                                                                                              'generate_medical_profile.html#load_patients',
+                                                                                                                                              'Medichatbot/chatbot/builder/generate_medical_profile.py'),
+                                                                      'Medichatbot.chatbot.builder.generate_medical_profile.populate_db': ( 'Medichatbot/builder/050 '
+                                                                                                                                            '- '
+                                                                                                                                            'generate_medical_profile.html#populate_db',
+                                                                                                                                            'Medichatbot/chatbot/builder/generate_medical_profile.py'),
+                                                                      'Medichatbot.chatbot.builder.generate_medical_profile.run': ( 'Medichatbot/builder/050 '
+                                                                                                                                    '- '
+                                                                                                                                    'generate_medical_profile.html#run',
+                                                                                                                                    'Medichatbot/chatbot/builder/generate_medical_profile.py')},
+            'Medichatbot.chatbot.builder.interactions': { 'Medichatbot.chatbot.builder.interactions.Base': ( 'Medichatbot/builder/030 - '
+                                                                                                             'interactions.html#base',
+                                                                                                             'Medichatbot/chatbot/builder/interactions.py'),
+                                                          'Medichatbot.chatbot.builder.interactions.Interaction': ( 'Medichatbot/builder/030 '
+                                                                                                                    '- '
+                                                                                                                    'interactions.html#interaction',
+                                                                                                                    'Medichatbot/chatbot/builder/interactions.py'),
+                                                          'Medichatbot.chatbot.builder.interactions.Interactions': ( 'Medichatbot/builder/030 '
+                                                                                                                     '- '
+                                                                                                                     'interactions.html#interactions',
+                                                                                                                     'Medichatbot/chatbot/builder/interactions.py'),
+                                                          'Medichatbot.chatbot.builder.interactions._extract_text_lines': ( 'Medichatbot/builder/030 '
+                                                                                                                            '- '
+                                                                                                                            'interactions.html#_extract_text_lines',
+                                                                                                                            'Medichatbot/chatbot/builder/interactions.py'),
+                                                          'Medichatbot.chatbot.builder.interactions._is_all_caps_title': ( 'Medichatbot/builder/030 '
+                                                                                                                           '- '
+                                                                                                                           'interactions.html#_is_all_caps_title',
+                                                                                                                           'Medichatbot/chatbot/builder/interactions.py'),
+                                                          'Medichatbot.chatbot.builder.interactions.build_rag_docs': ( 'Medichatbot/builder/030 '
+                                                                                                                       '- '
+                                                                                                                       'interactions.html#build_rag_docs',
+                                                                                                                       'Medichatbot/chatbot/builder/interactions.py'),
+                                                          'Medichatbot.chatbot.builder.interactions.index_in_chromadb': ( 'Medichatbot/builder/030 '
+                                                                                                                          '- '
+                                                                                                                          'interactions.html#index_in_chromadb',
+                                                                                                                          'Medichatbot/chatbot/builder/interactions.py'),
+                                                          'Medichatbot.chatbot.builder.interactions.init_schema': ( 'Medichatbot/builder/030 '
+                                                                                                                    '- '
+                                                                                                                    'interactions.html#init_schema',
+                                                                                                                    'Medichatbot/chatbot/builder/interactions.py'),
+                                                          'Medichatbot.chatbot.builder.interactions.normalize_level': ( 'Medichatbot/builder/030 '
+                                                                                                                        '- '
+                                                                                                                        'interactions.html#normalize_level',
+                                                                                                                        'Medichatbot/chatbot/builder/interactions.py'),
+                                                          'Medichatbot.chatbot.builder.interactions.parse_pdf': ( 'Medichatbot/builder/030 '
+                                                                                                                  '- '
+                                                                                                                  'interactions.html#parse_pdf',
+                                                                                                                  'Medichatbot/chatbot/builder/interactions.py'),
+                                                          'Medichatbot.chatbot.builder.interactions.process_pdf': ( 'Medichatbot/builder/030 '
+                                                                                                                    '- '
+                                                                                                                    'interactions.html#process_pdf',
+                                                                                                                    'Medichatbot/chatbot/builder/interactions.py'),
+                                                          'Medichatbot.chatbot.builder.interactions.save_to_sql': ( 'Medichatbot/builder/030 '
+                                                                                                                    '- '
+                                                                                                                    'interactions.html#save_to_sql',
+                                                                                                                    'Medichatbot/chatbot/builder/interactions.py'),
+                                                          'Medichatbot.chatbot.builder.interactions.to_rag_doc': ( 'Medichatbot/builder/030 '
+                                                                                                                   '- '
+                                                                                                                   'interactions.html#to_rag_doc',
+                                                                                                                   'Medichatbot/chatbot/builder/interactions.py')},
+            'Medichatbot.chatbot.builder.loinc': { 'Medichatbot.chatbot.builder.loinc.Base': ( 'Medichatbot/builder/020 - '
+                                                                                               'loinc_builder.html#base',
+                                                                                               'Medichatbot/chatbot/builder/loinc.py'),
+                                                   'Medichatbot.chatbot.builder.loinc.loinc': ( 'Medichatbot/builder/020 - '
+                                                                                                'loinc_builder.html#loinc',
+                                                                                                'Medichatbot/chatbot/builder/loinc.py'),
+                                                   'Medichatbot.chatbot.builder.loinc.mapto': ( 'Medichatbot/builder/020 - '
+                                                                                                'loinc_builder.html#mapto',
+                                                                                                'Medichatbot/chatbot/builder/loinc.py'),
+                                                   'Medichatbot.chatbot.builder.loinc.sourceorganization': ( 'Medichatbot/builder/020 - '
+                                                                                                             'loinc_builder.html#sourceorganization',
+                                                                                                             'Medichatbot/chatbot/builder/loinc.py')},
+            'Medichatbot.chatbot.builder.patients': { 'Medichatbot.chatbot.builder.patients.Base': ( 'Medichatbot/builder/040 - '
+                                                                                                     'patients.html#base',
+                                                                                                     'Medichatbot/chatbot/builder/patients.py'),
+                                                      'Medichatbot.chatbot.builder.patients.Patients': ( 'Medichatbot/builder/040 - '
+                                                                                                         'patients.html#patients',
+                                                                                                         'Medichatbot/chatbot/builder/patients.py'),
+                                                      'Medichatbot.chatbot.builder.patients.generate_patient': ( 'Medichatbot/builder/040 '
+                                                                                                                 '- '
+                                                                                                                 'patients.html#generate_patient',
+                                                                                                                 'Medichatbot/chatbot/builder/patients.py'),
+                                                      'Medichatbot.chatbot.builder.patients.init_schema': ( 'Medichatbot/builder/040 - '
+                                                                                                            'patients.html#init_schema',
+                                                                                                            'Medichatbot/chatbot/builder/patients.py'),
+                                                      'Medichatbot.chatbot.builder.patients.populate_db': ( 'Medichatbot/builder/040 - '
+                                                                                                            'patients.html#populate_db',
+                                                                                                            'Medichatbot/chatbot/builder/patients.py')},
+            'Medichatbot.chatbot.generator.CDA': { 'Medichatbot.chatbot.generator.CDA.Base': ( 'Medichatbot/Generators/020 - cda.html#base',
+                                                                                               'Medichatbot/chatbot/generator/CDA.py'),
+                                                   'Medichatbot.chatbot.generator.CDA.DocumentsFhir': ( 'Medichatbot/Generators/020 - '
+                                                                                                        'cda.html#documentsfhir',
+                                                                                                        'Medichatbot/chatbot/generator/CDA.py'),
+                                                   'Medichatbot.chatbot.generator.CDA.MedicalProfiles': ( 'Medichatbot/Generators/020 - '
+                                                                                                          'cda.html#medicalprofiles',
+                                                                                                          'Medichatbot/chatbot/generator/CDA.py'),
+                                                   'Medichatbot.chatbot.generator.CDA.add': ( 'Medichatbot/Generators/020 - cda.html#add',
+                                                                                              'Medichatbot/chatbot/generator/CDA.py'),
+                                                   'Medichatbot.chatbot.generator.CDA.add_code': ( 'Medichatbot/Generators/020 - '
+                                                                                                   'cda.html#add_code',
+                                                                                                   'Medichatbot/chatbot/generator/CDA.py'),
+                                                   'Medichatbot.chatbot.generator.CDA.build_cda_document': ( 'Medichatbot/Generators/020 - '
+                                                                                                             'cda.html#build_cda_document',
+                                                                                                             'Medichatbot/chatbot/generator/CDA.py'),
+                                                   'Medichatbot.chatbot.generator.CDA.build_header': ( 'Medichatbot/Generators/020 - '
+                                                                                                       'cda.html#build_header',
+                                                                                                       'Medichatbot/chatbot/generator/CDA.py'),
+                                                   'Medichatbot.chatbot.generator.CDA.build_section_diagnostics': ( 'Medichatbot/Generators/020 '
+                                                                                                                    '- '
+                                                                                                                    'cda.html#build_section_diagnostics',
+                                                                                                                    'Medichatbot/chatbot/generator/CDA.py'),
+                                                   'Medichatbot.chatbot.generator.CDA.build_section_resultats': ( 'Medichatbot/Generators/020 '
+                                                                                                                  '- '
+                                                                                                                  'cda.html#build_section_resultats',
+                                                                                                                  'Medichatbot/chatbot/generator/CDA.py'),
+                                                   'Medichatbot.chatbot.generator.CDA.build_section_resume': ( 'Medichatbot/Generators/020 '
+                                                                                                               '- '
+                                                                                                               'cda.html#build_section_resume',
+                                                                                                               'Medichatbot/chatbot/generator/CDA.py'),
+                                                   'Medichatbot.chatbot.generator.CDA.build_section_traitements': ( 'Medichatbot/Generators/020 '
+                                                                                                                    '- '
+                                                                                                                    'cda.html#build_section_traitements',
+                                                                                                                    'Medichatbot/chatbot/generator/CDA.py'),
+                                                   'Medichatbot.chatbot.generator.CDA.cda_date': ( 'Medichatbot/Generators/020 - '
+                                                                                                   'cda.html#cda_date',
+                                                                                                   'Medichatbot/chatbot/generator/CDA.py'),
+                                                   'Medichatbot.chatbot.generator.CDA.cda_date_short': ( 'Medichatbot/Generators/020 - '
+                                                                                                         'cda.html#cda_date_short',
+                                                                                                         'Medichatbot/chatbot/generator/CDA.py'),
+                                                   'Medichatbot.chatbot.generator.CDA.init_schema': ( 'Medichatbot/Generators/020 - '
+                                                                                                      'cda.html#init_schema',
+                                                                                                      'Medichatbot/chatbot/generator/CDA.py'),
+                                                   'Medichatbot.chatbot.generator.CDA.load_profiles': ( 'Medichatbot/Generators/020 - '
+                                                                                                        'cda.html#load_profiles',
+                                                                                                        'Medichatbot/chatbot/generator/CDA.py'),
+                                                   'Medichatbot.chatbot.generator.CDA.make_section': ( 'Medichatbot/Generators/020 - '
+                                                                                                       'cda.html#make_section',
+                                                                                                       'Medichatbot/chatbot/generator/CDA.py'),
+                                                   'Medichatbot.chatbot.generator.CDA.ns': ( 'Medichatbot/Generators/020 - cda.html#ns',
+                                                                                             'Medichatbot/chatbot/generator/CDA.py'),
+                                                   'Medichatbot.chatbot.generator.CDA.oid': ( 'Medichatbot/Generators/020 - cda.html#oid',
+                                                                                              'Medichatbot/chatbot/generator/CDA.py'),
+                                                   'Medichatbot.chatbot.generator.CDA.run': ( 'Medichatbot/Generators/020 - cda.html#run',
+                                                                                              'Medichatbot/chatbot/generator/CDA.py'),
+                                                   'Medichatbot.chatbot.generator.CDA.save_cda': ( 'Medichatbot/Generators/020 - '
+                                                                                                   'cda.html#save_cda',
+                                                                                                   'Medichatbot/chatbot/generator/CDA.py')},
+            'Medichatbot.chatbot.generator.Fhir': { 'Medichatbot.chatbot.generator.Fhir.Base': ( 'Medichatbot/Generators/010 - '
+                                                                                                 'fhir.html#base',
+                                                                                                 'Medichatbot/chatbot/generator/Fhir.py'),
+                                                    'Medichatbot.chatbot.generator.Fhir.DocumentsFhir': ( 'Medichatbot/Generators/010 - '
+                                                                                                          'fhir.html#documentsfhir',
+                                                                                                          'Medichatbot/chatbot/generator/Fhir.py'),
+                                                    'Medichatbot.chatbot.generator.Fhir.MedicalProfiles': ( 'Medichatbot/Generators/010 - '
+                                                                                                            'fhir.html#medicalprofiles',
+                                                                                                            'Medichatbot/chatbot/generator/Fhir.py'),
+                                                    'Medichatbot.chatbot.generator.Fhir.build_condition_resources': ( 'Medichatbot/Generators/010 '
+                                                                                                                      '- '
+                                                                                                                      'fhir.html#build_condition_resources',
+                                                                                                                      'Medichatbot/chatbot/generator/Fhir.py'),
+                                                    'Medichatbot.chatbot.generator.Fhir.build_fhir_bundle': ( 'Medichatbot/Generators/010 '
+                                                                                                              '- '
+                                                                                                              'fhir.html#build_fhir_bundle',
+                                                                                                              'Medichatbot/chatbot/generator/Fhir.py'),
+                                                    'Medichatbot.chatbot.generator.Fhir.build_medication_resources': ( 'Medichatbot/Generators/010 '
+                                                                                                                       '- '
+                                                                                                                       'fhir.html#build_medication_resources',
+                                                                                                                       'Medichatbot/chatbot/generator/Fhir.py'),
+                                                    'Medichatbot.chatbot.generator.Fhir.build_observation_resources': ( 'Medichatbot/Generators/010 '
+                                                                                                                        '- '
+                                                                                                                        'fhir.html#build_observation_resources',
+                                                                                                                        'Medichatbot/chatbot/generator/Fhir.py'),
+                                                    'Medichatbot.chatbot.generator.Fhir.build_patient_resource': ( 'Medichatbot/Generators/010 '
+                                                                                                                   '- '
+                                                                                                                   'fhir.html#build_patient_resource',
+                                                                                                                   'Medichatbot/chatbot/generator/Fhir.py'),
+                                                    'Medichatbot.chatbot.generator.Fhir.clinical_status': ( 'Medichatbot/Generators/010 - '
+                                                                                                            'fhir.html#clinical_status',
+                                                                                                            'Medichatbot/chatbot/generator/Fhir.py'),
+                                                    'Medichatbot.chatbot.generator.Fhir.fhir_date': ( 'Medichatbot/Generators/010 - '
+                                                                                                      'fhir.html#fhir_date',
+                                                                                                      'Medichatbot/chatbot/generator/Fhir.py'),
+                                                    'Medichatbot.chatbot.generator.Fhir.gender_fhir': ( 'Medichatbot/Generators/010 - '
+                                                                                                        'fhir.html#gender_fhir',
+                                                                                                        'Medichatbot/chatbot/generator/Fhir.py'),
+                                                    'Medichatbot.chatbot.generator.Fhir.init_schema': ( 'Medichatbot/Generators/010 - '
+                                                                                                        'fhir.html#init_schema',
+                                                                                                        'Medichatbot/chatbot/generator/Fhir.py'),
+                                                    'Medichatbot.chatbot.generator.Fhir.load_profiles': ( 'Medichatbot/Generators/010 - '
+                                                                                                          'fhir.html#load_profiles',
+                                                                                                          'Medichatbot/chatbot/generator/Fhir.py'),
+                                                    'Medichatbot.chatbot.generator.Fhir.new_id': ( 'Medichatbot/Generators/010 - '
+                                                                                                   'fhir.html#new_id',
+                                                                                                   'Medichatbot/chatbot/generator/Fhir.py'),
+                                                    'Medichatbot.chatbot.generator.Fhir.obs_interpretation': ( 'Medichatbot/Generators/010 '
+                                                                                                               '- '
+                                                                                                               'fhir.html#obs_interpretation',
+                                                                                                               'Medichatbot/chatbot/generator/Fhir.py'),
+                                                    'Medichatbot.chatbot.generator.Fhir.run': ( 'Medichatbot/Generators/010 - '
+                                                                                                'fhir.html#run',
+                                                                                                'Medichatbot/chatbot/generator/Fhir.py'),
+                                                    'Medichatbot.chatbot.generator.Fhir.save_fhir_bundle': ( 'Medichatbot/Generators/010 - '
+                                                                                                             'fhir.html#save_fhir_bundle',
+                                                                                                             'Medichatbot/chatbot/generator/Fhir.py'),
+                                                    'Medichatbot.chatbot.generator.Fhir.severity_code': ( 'Medichatbot/Generators/010 - '
+                                                                                                          'fhir.html#severity_code',
+                                                                                                          'Medichatbot/chatbot/generator/Fhir.py'),
+                                                    'Medichatbot.chatbot.generator.Fhir.verification_status': ( 'Medichatbot/Generators/010 '
+                                                                                                                '- '
+                                                                                                                'fhir.html#verification_status',
+                                                                                                                'Medichatbot/chatbot/generator/Fhir.py')},
+            'Medichatbot.chatbot.generator.PDF': { 'Medichatbot.chatbot.generator.PDF.Base': ( 'Medichatbot/Generators/030 - pdf.html#base',
+                                                                                               'Medichatbot/chatbot/generator/PDF.py'),
+                                                   'Medichatbot.chatbot.generator.PDF.DocumentsFhir': ( 'Medichatbot/Generators/030 - '
+                                                                                                        'pdf.html#documentsfhir',
+                                                                                                        'Medichatbot/chatbot/generator/PDF.py'),
+                                                   'Medichatbot.chatbot.generator.PDF.MedicalProfiles': ( 'Medichatbot/Generators/030 - '
+                                                                                                          'pdf.html#medicalprofiles',
+                                                                                                          'Medichatbot/chatbot/generator/PDF.py'),
+                                                   'Medichatbot.chatbot.generator.PDF._compute_age': ( 'Medichatbot/Generators/030 - '
+                                                                                                       'pdf.html#_compute_age',
+                                                                                                       'Medichatbot/chatbot/generator/PDF.py'),
+                                                   'Medichatbot.chatbot.generator.PDF._visit_text_summary': ( 'Medichatbot/Generators/030 '
+                                                                                                              '- '
+                                                                                                              'pdf.html#_visit_text_summary',
+                                                                                                              'Medichatbot/chatbot/generator/PDF.py'),
+                                                   'Medichatbot.chatbot.generator.PDF.build_diagnostics_block': ( 'Medichatbot/Generators/030 '
+                                                                                                                  '- '
+                                                                                                                  'pdf.html#build_diagnostics_block',
+                                                                                                                  'Medichatbot/chatbot/generator/PDF.py'),
+                                                   'Medichatbot.chatbot.generator.PDF.build_footer_block': ( 'Medichatbot/Generators/030 - '
+                                                                                                             'pdf.html#build_footer_block',
+                                                                                                             'Medichatbot/chatbot/generator/PDF.py'),
+                                                   'Medichatbot.chatbot.generator.PDF.build_header_block': ( 'Medichatbot/Generators/030 - '
+                                                                                                             'pdf.html#build_header_block',
+                                                                                                             'Medichatbot/chatbot/generator/PDF.py'),
+                                                   'Medichatbot.chatbot.generator.PDF.build_labs_block': ( 'Medichatbot/Generators/030 - '
+                                                                                                           'pdf.html#build_labs_block',
+                                                                                                           'Medichatbot/chatbot/generator/PDF.py'),
+                                                   'Medichatbot.chatbot.generator.PDF.build_medications_block': ( 'Medichatbot/Generators/030 '
+                                                                                                                  '- '
+                                                                                                                  'pdf.html#build_medications_block',
+                                                                                                                  'Medichatbot/chatbot/generator/PDF.py'),
+                                                   'Medichatbot.chatbot.generator.PDF.build_notes_block': ( 'Medichatbot/Generators/030 - '
+                                                                                                            'pdf.html#build_notes_block',
+                                                                                                            'Medichatbot/chatbot/generator/PDF.py'),
+                                                   'Medichatbot.chatbot.generator.PDF.build_pdf': ( 'Medichatbot/Generators/030 - '
+                                                                                                    'pdf.html#build_pdf',
+                                                                                                    'Medichatbot/chatbot/generator/PDF.py'),
+                                                   'Medichatbot.chatbot.generator.PDF.build_styles': ( 'Medichatbot/Generators/030 - '
+                                                                                                       'pdf.html#build_styles',
+                                                                                                       'Medichatbot/chatbot/generator/PDF.py'),
+                                                   'Medichatbot.chatbot.generator.PDF.init_schema': ( 'Medichatbot/Generators/030 - '
+                                                                                                      'pdf.html#init_schema',
+                                                                                                      'Medichatbot/chatbot/generator/PDF.py'),
+                                                   'Medichatbot.chatbot.generator.PDF.load_profiles': ( 'Medichatbot/Generators/030 - '
+                                                                                                        'pdf.html#load_profiles',
+                                                                                                        'Medichatbot/chatbot/generator/PDF.py'),
+                                                   'Medichatbot.chatbot.generator.PDF.run': ( 'Medichatbot/Generators/030 - pdf.html#run',
+                                                                                              'Medichatbot/chatbot/generator/PDF.py'),
+                                                   'Medichatbot.chatbot.generator.PDF.save_pdf_record': ( 'Medichatbot/Generators/030 - '
+                                                                                                          'pdf.html#save_pdf_record',
+                                                                                                          'Medichatbot/chatbot/generator/PDF.py'),
+                                                   'Medichatbot.chatbot.generator.PDF.section_banner': ( 'Medichatbot/Generators/030 - '
+                                                                                                         'pdf.html#section_banner',
+                                                                                                         'Medichatbot/chatbot/generator/PDF.py')},
+            'Medichatbot.chatbot.injector.pubmed_injector': { 'Medichatbot.chatbot.injector.pubmed_injector.Base': ( 'Medichatbot/injectors/020 '
+                                                                                                                     '- '
+                                                                                                                     'pubmed_injector.html#base',
+                                                                                                                     'Medichatbot/chatbot/injector/pubmed_injector.py'),
+                                                              'Medichatbot.chatbot.injector.pubmed_injector.Pubmed_docs': ( 'Medichatbot/injectors/020 '
+                                                                                                                            '- '
+                                                                                                                            'pubmed_injector.html#pubmed_docs',
+                                                                                                                            'Medichatbot/chatbot/injector/pubmed_injector.py'),
+                                                              'Medichatbot.chatbot.injector.pubmed_injector.Pubmed_ingested': ( 'Medichatbot/injectors/020 '
+                                                                                                                                '- '
+                                                                                                                                'pubmed_injector.html#pubmed_ingested',
+                                                                                                                                'Medichatbot/chatbot/injector/pubmed_injector.py'),
+                                                              'Medichatbot.chatbot.injector.pubmed_injector.ingest': ( 'Medichatbot/injectors/020 '
+                                                                                                                       '- '
+                                                                                                                       'pubmed_injector.html#ingest',
+                                                                                                                       'Medichatbot/chatbot/injector/pubmed_injector.py'),
+                                                              'Medichatbot.chatbot.injector.pubmed_injector.init_schema': ( 'Medichatbot/injectors/020 '
+                                                                                                                            '- '
+                                                                                                                            'pubmed_injector.html#init_schema',
+                                                                                                                            'Medichatbot/chatbot/injector/pubmed_injector.py'),
+                                                              'Medichatbot.chatbot.injector.pubmed_injector.load_done_set': ( 'Medichatbot/injectors/020 '
+                                                                                                                              '- '
+                                                                                                                              'pubmed_injector.html#load_done_set',
+                                                                                                                              'Medichatbot/chatbot/injector/pubmed_injector.py'),
+                                                              'Medichatbot.chatbot.injector.pubmed_injector.mark_done_batch': ( 'Medichatbot/injectors/020 '
+                                                                                                                                '- '
+                                                                                                                                'pubmed_injector.html#mark_done_batch',
+                                                                                                                                'Medichatbot/chatbot/injector/pubmed_injector.py')},
+            'Medichatbot.chatbot.injector.qa_injector': { 'Medichatbot.chatbot.injector.qa_injector.Base': ( 'Medichatbot/injectors/010 - '
+                                                                                                             'qa_injector.html#base',
+                                                                                                             'Medichatbot/chatbot/injector/qa_injector.py'),
+                                                          'Medichatbot.chatbot.injector.qa_injector.QA_Index': ( 'Medichatbot/injectors/010 '
+                                                                                                                 '- '
+                                                                                                                 'qa_injector.html#qa_index',
+                                                                                                                 'Medichatbot/chatbot/injector/qa_injector.py'),
+                                                          'Medichatbot.chatbot.injector.qa_injector.example_filtered_query': ( 'Medichatbot/injectors/010 '
+                                                                                                                               '- '
+                                                                                                                               'qa_injector.html#example_filtered_query',
+                                                                                                                               'Medichatbot/chatbot/injector/qa_injector.py'),
+                                                          'Medichatbot.chatbot.injector.qa_injector.get_collection': ( 'Medichatbot/injectors/010 '
+                                                                                                                       '- '
+                                                                                                                       'qa_injector.html#get_collection',
+                                                                                                                       'Medichatbot/chatbot/injector/qa_injector.py'),
+                                                          'Medichatbot.chatbot.injector.qa_injector.index_in_chromadb': ( 'Medichatbot/injectors/010 '
+                                                                                                                          '- '
+                                                                                                                          'qa_injector.html#index_in_chromadb',
+                                                                                                                          'Medichatbot/chatbot/injector/qa_injector.py'),
+                                                          'Medichatbot.chatbot.injector.qa_injector.ingest': ( 'Medichatbot/injectors/010 '
+                                                                                                               '- qa_injector.html#ingest',
+                                                                                                               'Medichatbot/chatbot/injector/qa_injector.py'),
+                                                          'Medichatbot.chatbot.injector.qa_injector.init_schema': ( 'Medichatbot/injectors/010 '
+                                                                                                                    '- '
+                                                                                                                    'qa_injector.html#init_schema',
+                                                                                                                    'Medichatbot/chatbot/injector/qa_injector.py'),
+                                                          'Medichatbot.chatbot.injector.qa_injector.save_to_sql': ( 'Medichatbot/injectors/010 '
+                                                                                                                    '- '
+                                                                                                                    'qa_injector.html#save_to_sql',
+                                                                                                                    'Medichatbot/chatbot/injector/qa_injector.py')},
+            'Medichatbot.chatbot.misc.db_utility': { 'Medichatbot.chatbot.misc.db_utility.InterceptHandler': ( 'Medichatbot/misc/db_utility.html#intercepthandler',
+                                                                                                               'Medichatbot/chatbot/misc/db_utility.py'),
+                                                     'Medichatbot.chatbot.misc.db_utility.InterceptHandler.emit': ( 'Medichatbot/misc/db_utility.html#intercepthandler.emit',
+                                                                                                                    'Medichatbot/chatbot/misc/db_utility.py'),
+                                                     'Medichatbot.chatbot.misc.db_utility.assign_alchemy_logger': ( 'Medichatbot/misc/db_utility.html#assign_alchemy_logger',
+                                                                                                                    'Medichatbot/chatbot/misc/db_utility.py'),
+                                                     'Medichatbot.chatbot.misc.db_utility.auto_index': ( 'Medichatbot/misc/db_utility.html#auto_index',
+                                                                                                         'Medichatbot/chatbot/misc/db_utility.py'),
+                                                     'Medichatbot.chatbot.misc.db_utility.auto_index_by_name': ( 'Medichatbot/misc/db_utility.html#auto_index_by_name',
+                                                                                                                 'Medichatbot/chatbot/misc/db_utility.py'),
+                                                     'Medichatbot.chatbot.misc.db_utility.get_engine': ( 'Medichatbot/misc/db_utility.html#get_engine',
+                                                                                                         'Medichatbot/chatbot/misc/db_utility.py'),
+                                                     'Medichatbot.chatbot.misc.db_utility.make_table_args': ( 'Medichatbot/misc/db_utility.html#make_table_args',
+                                                                                                              'Medichatbot/chatbot/misc/db_utility.py')},
+            'Medichatbot.chatbot.misc.settings': { 'Medichatbot.chatbot.misc.settings.DBConfig': ( 'Medichatbot/misc/settings.html#dbconfig',
+                                                                                                   'Medichatbot/chatbot/misc/settings.py'),
+                                                   'Medichatbot.chatbot.misc.settings.DBConfig.get_connection_string': ( 'Medichatbot/misc/settings.html#dbconfig.get_connection_string',
+                                                                                                                         'Medichatbot/chatbot/misc/settings.py'),
+                                                   'Medichatbot.chatbot.misc.settings.DBConfig.get_schema': ( 'Medichatbot/misc/settings.html#dbconfig.get_schema',
+                                                                                                              'Medichatbot/chatbot/misc/settings.py'),
+                                                   'Medichatbot.chatbot.misc.settings.LogConfig': ( 'Medichatbot/misc/settings.html#logconfig',
+                                                                                                    'Medichatbot/chatbot/misc/settings.py'),
+                                                   'Medichatbot.chatbot.misc.settings.LogConfig.resolved_path': ( 'Medichatbot/misc/settings.html#logconfig.resolved_path',
+                                                                                                                  'Medichatbot/chatbot/misc/settings.py'),
+                                                   'Medichatbot.chatbot.misc.settings.PostgresConfig': ( 'Medichatbot/misc/settings.html#postgresconfig',
+                                                                                                         'Medichatbot/chatbot/misc/settings.py'),
+                                                   'Medichatbot.chatbot.misc.settings.SQLiteConfig': ( 'Medichatbot/misc/settings.html#sqliteconfig',
+                                                                                                       'Medichatbot/chatbot/misc/settings.py'),
+                                                   'Medichatbot.chatbot.misc.settings.Settings': ( 'Medichatbot/misc/settings.html#settings',
+                                                                                                   'Medichatbot/chatbot/misc/settings.py'),
+                                                   'Medichatbot.chatbot.misc.settings.Settings.get_chroma_path': ( 'Medichatbot/misc/settings.html#settings.get_chroma_path',
+                                                                                                                   'Medichatbot/chatbot/misc/settings.py'),
+                                                   'Medichatbot.chatbot.misc.settings.Settings.model_post_init': ( 'Medichatbot/misc/settings.html#settings.model_post_init',
+                                                                                                                   'Medichatbot/chatbot/misc/settings.py'),
+                                                   'Medichatbot.chatbot.misc.settings.Settings.settings_customise_sources': ( 'Medichatbot/misc/settings.html#settings.settings_customise_sources',
+                                                                                                                              'Medichatbot/chatbot/misc/settings.py')},
+            'Medichatbot.chatbot.misc.utilities': { 'Medichatbot.chatbot.misc.utilities.build_database': ( 'Medichatbot/misc/utilitiies.html#build_database',
+                                                                                                           'Medichatbot/chatbot/misc/utilities.py'),
+                                                    'Medichatbot.chatbot.misc.utilities.detect_encoding': ( 'Medichatbot/misc/utilitiies.html#detect_encoding',
+                                                                                                            'Medichatbot/chatbot/misc/utilities.py'),
+                                                    'Medichatbot.chatbot.misc.utilities.init_schema': ( 'Medichatbot/misc/utilitiies.html#init_schema',
+                                                                                                        'Medichatbot/chatbot/misc/utilities.py'),
+                                                    'Medichatbot.chatbot.misc.utilities.load_file_to_sql': ( 'Medichatbot/misc/utilitiies.html#load_file_to_sql',
+                                                                                                             'Medichatbot/chatbot/misc/utilities.py'),
+                                                    'Medichatbot.chatbot.misc.utilities.safe_read_tsv': ( 'Medichatbot/misc/utilitiies.html#safe_read_tsv',
+                                                                                                          'Medichatbot/chatbot/misc/utilities.py')},
+            'Medichatbot.core': {'Medichatbot.core.foo': ('core.html#foo', 'Medichatbot/core.py')}}}

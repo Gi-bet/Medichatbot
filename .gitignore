@@ -38,6 +38,10 @@ parts/
 sdist/
 var/
 wheels/
+docs/
+chroma/
+db/
+nbs/Medichatbot/data/
 *.egg-info/
 .installed.cfg
 *.egg

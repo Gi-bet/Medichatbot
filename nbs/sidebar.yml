@@ -1,0 +1,14 @@
+website:
+  sidebar:
+    contents:
+      - index.ipynb
+      - 00_core.ipynb
+      - section: Medichatbot
+        contents:
+          - section: builder
+            contents:
+              - Medichatbot\builder\drugs_builder.ipynb
+          - section: misc
+            contents:
+              - Medichatbot\misc\db_utility.ipynb
+              - Medichatbot\misc\settings.ipynb

@@ -1,0 +1,108 @@
+{
+    "db_drug" : {
+        "type": "postgres",
+        "dbschema": "drug",
+        "sqlite": {
+            "path": "db/drug.db",
+            "schena": ""
+        },
+        "postgres" : {
+            "name": "Medichatbot",
+            "dbname": "Medichatbot",
+            "user": "Medichatbot",
+            "password": "1234",
+            "host": "localhost",
+            "port": 5432,
+            "enabled": true
+        }        
+    },
+    "db_loinc" : {
+        "type": "sqlite",
+        "dbschema": "loinc",
+        "sqlite": {
+            "path": "db/loinc.db"
+        },
+        "postgres" : {
+            "name": "Medichatbot",
+            "dbname": "Medichatbot",
+            "user": "Medichatbot",
+            "password": "1234",
+            "host": "localhost",
+            "port": 5432,
+            "enabled": true
+        } 
+    },
+    "db_interactions" : {
+        "type": "sqlite",
+        "dbschema": "interactions",
+        "sqlite": {
+            "path": "db/interactions.db"
+        },
+        "postgres" : {
+            "name": "Medichatbot",
+            "dbname": "Medichatbot",
+            "user": "Medichatbot",
+            "password": "1234",
+            "host": "localhost",
+            "port": 5432,
+            "enabled": true
+        } 
+    },
+    "db_patients" : {
+        "type": "postgres",
+        "dbschema": "patients",
+        "sqlite": {
+            "path": "db/patients.db"
+        },
+        "postgres" : {
+            "name": "Medichatbot",
+            "dbname": "Medichatbot",
+            "user": "Medichatbot",
+            "password": "1234",
+            "host": "localhost",
+            "port": 5432,
+            "enabled": true
+        } 
+    },
+    "db_medprofile" : {
+        "type": "sqlite",
+        "dbschema": "medical_profile",
+        "sqlite": {
+            "path": "db/medical_profile.db"
+        },
+        "postgres" : {
+            "name": "Medichatbot",
+            "dbname": "Medichatbot",
+            "user": "Medichatbot",
+            "password": "1234",
+            "host": "localhost",
+            "port": 5432,
+            "enabled": true
+        } 
+    },
+    "db_qa" : {
+        "type": "sqlite",
+        "dbschema": "qa",
+        "sqlite": {
+            "path": "db/qa.db"
+        },
+        "postgres" : {
+            "name": "Medichatbot",
+            "dbname": "Medichatbot",
+            "user": "Medichatbot",
+            "password": "1234",
+            "host": "localhost",
+            "port": 5432,
+            "enabled": true
+        } 
+    },
+    "injector_log": {
+        "level": "INFO",
+        "path": "logs/injectors"
+    },
+    "chroma_db": "chroma",
+    "anthropic_api_key": "123",
+    "gemini_api_key": "456",   
+    "openai_api_key": "789"   
+
+}
